@@ -1,0 +1,5 @@
+# Large source data and generated results remain in Codespace storage, not GitHub.
+*.csv
+*.json
+*.log
+__pycache__/
